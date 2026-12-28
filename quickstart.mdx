@@ -60,7 +60,7 @@ Before you begin, you need:
     Retrieve a list of phone numbers from the production API.
 
     ```bash
-    curl "https://api.amplify.xyz/v1/numbers?limit=10" \
+    curl "https://api.amplify.xyz/v1/numbers/list" \
       --header "Authorization: Bearer $AMPLIFY_ACCESS_TOKEN" \
       --header "Accept: application/json"
     ```
@@ -68,26 +68,23 @@ Before you begin, you need:
   </Step>
 
   <Step title="Inspect the response">
-    A successful list response contains a `data` array and pagination metadata.
+    A successful response contains a `data` array with one entry for each phone number on your account.
 
     ```json
     {
-      "data": [],
-      "meta": {
-        "total": 0,
-        "next_cursor": "",
-        "previous_cursor": "",
-        "limit": 10,
-        "request_id": "9b16f7a0-fdb4-457a-8cad-fa158c71cf78"
-      }
+      "status": 1,
+      "message": "Numbers list retrieved successfully",
+      "data": [
+        {
+          "number_id": 701,
+          "order_id": "2900178196915815935",
+          "fax_number": "+12025550100"
+        }
+      ]
     }
     ```
   </Step>
 </Steps>
-
-<Tip>
-  Save the `meta.request_id` value when troubleshooting a request.
-</Tip>
 
 ## Next steps
 

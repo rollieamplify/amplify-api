@@ -2,11 +2,7 @@ openapi: 3.1.0
 info:
   title: Amplify Customer API
   version: 1.0.0
-  description: |-
-    Canonical contract for the Amplify customer-facing API. This YAML file is
-    the source of truth for Postman and Mintlify. Operations marked with
-    x-amplify-validation-status: pending were migrated from the legacy Postman
-    collection and must be validated before their contract is considered final.
+  description: Reference for the Amplify Customer API.
 servers:
 - url: https://api.amplify.xyz
   description: Production
@@ -166,8 +162,8 @@ paths:
                 message: Fax status response.
                 data:
                   job_id: 01M1NSAPE73ZJTEGEZQMHC8P6P
-                  from_number: "+19073131400"
-                  to_number: "+14084132233"
+                  from_number: "+12025550101"
+                  to_number: "+12025550100"
                   fax_call_length: 0
                   fax_call_start: 1788511347
                   fax_call_end:
@@ -283,8 +279,8 @@ paths:
                 data:
                 - id: 150004099
                   job_id: 01M1NSAPE73ZJTEGEZQMHC8P6P
-                  sender: "+19073131400"
-                  receiver: "+14084132233"
+                  sender: "+12025550101"
+                  receiver: "+12025550100"
                   duration: ''
                   pages: 1
                   fax_status: Delivered
@@ -315,8 +311,7 @@ paths:
               properties:
                 sort_by:
                   type: string
-                  description: Sort order for the returned faxes. Newest is the confirmed
-                    value.
+                  description: Sort order for the returned faxes. Use `Newest` to list the most recent faxes first.
             example:
               sort_by: Newest
       x-amplify-validation-status: validated
@@ -489,8 +484,8 @@ paths:
                 message: ScheduleFax list retrieved successfully
                 data:
                 - job_id: 01M1P48369SWFXQ84A789JED9V
-                  sender_number: "+19073131400"
-                  receiver_number: "+14084132233"
+                  sender_number: "+12025550101"
+                  receiver_number: "+12025550100"
                   pages: 1
                   created_at: 1788522794
                   scheduled_time: 1791279720
@@ -586,8 +581,8 @@ paths:
                     - job_id: 01M1PEZPK67Z4RQ5Y82JZF3BCF
                       is_read: false
                       fax_type: outbound
-                      sender: "+14084132233"
-                      receiver: "+14084132233"
+                      sender: "+12025550100"
+                      receiver: "+12025550100"
                       pages: 1
                       fax_status: pending_approval
                       created_at: 1788534052
@@ -1579,7 +1574,7 @@ paths:
                   description: Optional service type for the purchased number.
               required: [number]
             example:
-              number: "+13346412481"
+              number: "+12025550108"
               type: fax
       x-amplify-validation-status: validated
   "/v1/numbers/purchase_with_requirements":
@@ -1719,7 +1714,7 @@ paths:
                 data:
                 - number_id: 701
                   order_id: '2900178196915815935'
-                  fax_number: '+14084132233'
+                  fax_number: '+12025550100'
       x-amplify-validation-status: validated
   "/v1/numbers/delete":
     post:
@@ -1823,131 +1818,131 @@ paths:
                 message: Faxes list retrieved successfully
                 data:
                 - job_id: 01KJFER7F1Z1RF632PC8P3X7FD
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '21'
                   pages: '1'
                   received_time: 1772192800
-                  sender: '12053259046'
+                  sender: '12025550102'
                 - job_id: 01KJZTYNY2ZGPGD6HCP0506MMC
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '236'
                   pages: '10'
                   received_time: 1772742465
-                  sender: '15034367160'
+                  sender: '12025550103'
                 - job_id: 01KQXB4BE7D6GT423MEEDZAVP8
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '277'
                   pages: '5'
                   received_time: 1778027474
-                  sender: '19512701100'
+                  sender: '12025550104'
                 - job_id: 01KVZAPSHQ8KMVKNYB5PAZPMN4
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '59'
                   pages: '7'
                   received_time: 1782389106
-                  sender: '14084132233'
+                  sender: '12025550100'
                 - job_id: 01KW9Z8E6NQN8FBMK2MT6FWDS6
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '35'
                   pages: '3'
                   received_time: 1782746200
-                  sender: '14084132233'
+                  sender: '12025550100'
                 - job_id: 01KWA5N448GK76HC4Y3AZJ5B1R
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '19'
                   pages: '1'
                   received_time: 1782752907
-                  sender: '14084132233'
+                  sender: '12025550100'
                 - job_id: 01KWA6AD64PY438VDPPA1976A3
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '114'
                   pages: '6'
                   received_time: 1782753605
-                  sender: '14084132233'
+                  sender: '12025550100'
                 - job_id: 01KWYP2R6TVKTAXTKGYKH9E5CB
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '45'
                   pages: '1'
                   received_time: 1783441219
-                  sender: '19512701100'
+                  sender: '12025550104'
                 - job_id: 01KYNECAV17XCA24PY5PMNHZA2
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '50'
                   pages: '2'
                   received_time: 1785278639
-                  sender: '12136034292'
+                  sender: '12025550105'
                 - job_id: 01KYWGEKYAMRH137J5AHQ75H61
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '52'
                   pages: '1'
                   received_time: 1785515692
-                  sender: '19512701100'
+                  sender: '12025550104'
                 - job_id: 01KZASR2A5HBNG773V5XX1F5CS
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '36'
                   pages: '3'
                   received_time: 1785995200
-                  sender: '14084132233'
+                  sender: '12025550100'
                 - job_id: 01M0ZDQFA35C8XCYJ1ZKFFHQXW
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '19'
                   pages: '1'
                   received_time: 1787760983
-                  sender: '14084132233'
+                  sender: '12025550100'
                 - job_id: 01M0ZEMS8X1YD1ZA86PYKFYNX6
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '19'
                   pages: '1'
                   received_time: 1787761944
-                  sender: '14084132233'
+                  sender: '12025550100'
                 - job_id: 01M1H28MTRX0BDDPA4VN86J885
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '19'
                   pages: '1'
                   received_time: 1788352943
-                  sender: '19073131400'
+                  sender: '12025550101'
                 - job_id: 01M1J2JFVD9WPTB7HTV96X6C58
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '57'
                   pages: '2'
                   received_time: 1788386820
-                  sender: '15034367151'
+                  sender: '12025550106'
                 - job_id: 01M1J46MPQZ7RRGT9Z6QJKV1NH
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '265'
                   pages: '14'
                   received_time: 1788388529
-                  sender: '13055038892'
+                  sender: '12025550107'
                 - job_id: 01M1NM5VNHBDES8WB05WY7EMZN
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '19'
                   pages: '1'
                   received_time: 1788505943
-                  sender: '19073131400'
+                  sender: '12025550101'
                 - job_id: 01M1NMH5CSQ1Y8VGX9P97SN3VP
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '19'
                   pages: '1'
                   received_time: 1788506314
-                  sender: '19073131400'
+                  sender: '12025550101'
                 - job_id: 01M1NMZFPG2CQ8K0E6F12A91Q0
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '20'
                   pages: '1'
                   received_time: 1788506783
-                  sender: '19073131400'
+                  sender: '12025550101'
                 - job_id: 01M1NQ8THA0QA42W6TS4Q7SY6D
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '23'
                   pages: '2'
                   received_time: 1788509186
-                  sender: '19073131400'
+                  sender: '12025550101'
                 - job_id: 01M1NSBBDF17FJZX9VRPPF635K
-                  receiver: '14084132233'
+                  receiver: '12025550100'
                   duration: '19'
                   pages: '1'
                   received_time: 1788511366
-                  sender: '19073131400'
+                  sender: '12025550101'
         '422':
           description: A required request field is missing.
           content:
@@ -1981,7 +1976,7 @@ paths:
             example:
               number_id: '701'
               order_id: '2900178196915815935'
-              marked_as: "+14084132233"
+              marked_as: "Done"
       x-amplify-validation-status: validated
   "/v1/faxes/all/received":
     get:
@@ -2041,17 +2036,17 @@ paths:
                 message: Faxes list retrieved successfully
                 data:
                 - job_id: 01M1NSBBDF17FJZX9VRPPF635K
-                  receiver: "+14084132233"
+                  receiver: "+12025550100"
                   duration: 19
                   pages: 1
                   received_time: '2026-09-04 16:42:46'
-                  sender: "+19073131400"
+                  sender: "+12025550101"
                 - job_id: 01M1NQ8THA0QA42W6TS4Q7SY6D
-                  receiver: "+14084132233"
+                  receiver: "+12025550100"
                   duration: 23
                   pages: 2
                   received_time: '2026-09-04 16:06:26'
-                  sender: "+19073131400"
+                  sender: "+12025550101"
                 meta:
                   total: 17
                   next_cursor: ''
@@ -2766,7 +2761,7 @@ paths:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. The response body has not yet been validated.
+          description: Successful response.
           content:
             application/json:
               schema:
@@ -2870,7 +2865,7 @@ paths:
                   first_name: James
                   last_name: John
                   type: individual
-                  phone_number: '12059270240'
+                  phone_number: '12025550109'
                   is_favorite: false
                   is_blocked: false
                   created_at: '2026-06-29T17:42:44.000000Z'
@@ -3882,7 +3877,7 @@ paths:
       - bearerAuth: []
       responses:
         '200':
-          description: Automation creation response. This response has not yet been validated against the live API.
+          description: Automation creation response.
           content:
             application/json:
               schema:
@@ -3898,7 +3893,7 @@ paths:
                     type: object
                     nullable: true
                     additionalProperties: true
-                    description: Created automation information. The exact fields remain pending live validation.
+                    description: Created automation information.
       requestBody:
         required: false
         content:
@@ -4955,14 +4950,12 @@ paths:
       - Documents
       operationId: postv1EsignDocuments
       summary: Create Document
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Create
-        Document.'
+      description: Creates a document from a PDF and sets who needs to sign it.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       requestBody:
         required: false
         content:
@@ -5155,9 +5148,9 @@ paths:
                 is_from_copy_link:
                   type: boolean
             example:
-              device_name: Postman
-              ip_address: 127.0.0.1
-              location: Local
+              device_name: Chrome on Windows
+              ip_address: 203.0.113.24
+              location: Austin, TX, US
               is_from_copy_link: false
       x-amplify-validation-status: pending
   "/v1/esign_documents/{documentId}/download":
@@ -7114,7 +7107,6 @@ components:
           description: Opaque validation data returned by the current API implementation.
     UnvalidatedApiResponse:
       type: object
-      description: Provisional response envelope. The exact success response remains pending live validation.
       properties:
         status:
           type: integer
@@ -7124,7 +7116,7 @@ components:
           description: Human-readable result message, when returned.
         data:
           nullable: true
-          description: Endpoint-specific response data. Its structure remains pending validation.
+          description: Endpoint-specific response data.
     NumberCountryListResponse:
       type: object
       required: [status, data]

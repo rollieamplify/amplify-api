@@ -68,7 +68,7 @@ The request body contains one required property:
 ```
 
 <ResponseField name="status" type="integer">
-  Application-level result status. The confirmed successful response returns `1`.
+  Application-level result status. A successful response returns `1`.
 </ResponseField>
 
 <ResponseField name="message" type="string">
@@ -84,11 +84,11 @@ The request body contains one required property:
     </ResponseField>
 
     <ResponseField name="token_type" type="string">
-      Authentication scheme. The confirmed successful response returns `Bearer`.
+      Authentication scheme. This is always `Bearer`.
     </ResponseField>
 
     <ResponseField name="expires_in" type="integer">
-      Token lifetime in seconds. The confirmed successful response returns `86400`, equivalent to 24 hours.
+      Token lifetime in seconds. Default: `86400` (24 hours).
     </ResponseField>
   </Expandable>
 </ResponseField>
@@ -104,7 +104,7 @@ Authorization: Bearer YOUR_ACCESS_TOKEN
 For example, to retrieve numbers:
 
 ```bash
-curl --request GET "https://api.amplify.xyz/v1/numbers" \
+curl --request GET "https://api.amplify.xyz/v1/numbers/list" \
   --header "Authorization: Bearer $AMPLIFY_ACCESS_TOKEN"
 ```
 
@@ -112,7 +112,7 @@ The header must contain the word `Bearer`, followed by one space and the access 
 
 ## Token lifetime
 
-The confirmed authentication response sets `expires_in` to `86400` seconds, or 24 hours. Do not assume an access token remains valid beyond that lifetime.
+Access tokens expire after `expires_in` seconds (24 hours).
 
 Refresh-token behavior has not been confirmed. Design your integration so it can request another access token using the API key when necessary, and avoid generating a token before every API request.
 

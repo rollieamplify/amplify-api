@@ -74,7 +74,7 @@ paths:
             schema:
               "$ref": "#/components/schemas/SendFaxJsonRequest"
             example:
-              fax_number: "+12509997881"
+              fax_number: "+12025550142"
               fax_data:
               - file_name: document.pdf
                 file_url: https://example.com/document.pdf
@@ -111,7 +111,7 @@ paths:
               "$ref": "#/components/schemas/ForwardFaxRequest"
             example:
               job_id: '12345'
-              fax_number: "+12509997881"
+              fax_number: "+12025550142"
       responses:
         '200':
           description: Fax processed for sending.
@@ -1140,39 +1140,38 @@ paths:
                           type: string
               required: [country_code]
             example:
-              name: John doe
-              street_address: 1 Wilerstrasse
-              locality: Amlikon-Bissegg
-              country_code: CH
-              postal_code: '8514'
-              administrative_area: TG
+              name: Jane Smith
+              street_address: 100 Example Street
+              locality: Example City
+              country_code: US
+              postal_code: '90001'
+              administrative_area: CA
               address_components:
-              - long_name: Wilerstrasse
-                short_name: Wilerstrasse
+              - long_name: '100'
+                short_name: '100'
+                types:
+                - street_number
+              - long_name: Example Street
+                short_name: Example Street
                 types:
                 - route
-              - long_name: Amlikon-Bissegg
-                short_name: Amlikon-Bissegg
+              - long_name: Example City
+                short_name: Example City
                 types:
                 - locality
                 - political
-              - long_name: Weinfelden
-                short_name: Weinfelden
-                types:
-                - administrative_area_level_2
-                - political
-              - long_name: Thurgau
-                short_name: TG
+              - long_name: California
+                short_name: CA
                 types:
                 - administrative_area_level_1
                 - political
-              - long_name: Switzerland
-                short_name: CH
+              - long_name: United States
+                short_name: US
                 types:
                 - country
                 - political
-              - long_name: '8514'
-                short_name: '8514'
+              - long_name: '90001'
+                short_name: '90001'
                 types:
                 - postal_code
       x-amplify-validation-status: partially-validated
@@ -1326,8 +1325,8 @@ paths:
               example:
                 status: 1
                 data:
-                - { code: AU, name: Australia, prefix: 61, tier: 2 }
                 - { code: US, name: United States, prefix: 1, tier: 0 }
+                - { code: AU, name: Australia, prefix: 61, tier: 2 }
       x-amplify-validation-status: validated
   "/v1/numbers/area-list":
     post:
@@ -1348,7 +1347,7 @@ paths:
               example:
                 status: 1
                 data:
-                - { name: Adelaide, country_code: AU, code: '8', prefix: '8' }
+                - { name: District of Columbia, country_code: US, code: '202', prefix: '202' }
         '422':
           description: Required country code was not supplied.
           content:
@@ -1367,7 +1366,7 @@ paths:
                   type: string
               required: [country_code]
             example:
-              country_code: AU
+              country_code: US
       x-amplify-validation-status: validated
   "/v1/numbers/available-list":
     post:
@@ -1387,7 +1386,7 @@ paths:
                 $ref: '#/components/schemas/AvailableNumbersResponse'
               example:
                 status: 1
-                data: ['+41912470045', '+41912470046']
+                data: ['+12025550110', '+12025550111']
         '422':
           description: A required country code or area code was not supplied.
           content:
@@ -1416,8 +1415,8 @@ paths:
                   description: Area code used to filter the available numbers within the specified country.
               required: [country_code, code]
             example:
-              country_code: CH
-              code: '91'
+              country_code: US
+              code: '202'
       x-amplify-validation-status: validated
   "/v1/numbers/search":
     post:
@@ -1462,7 +1461,7 @@ paths:
                   description: Phone number in E.164 format.
               required: [number]
             example:
-              number: "+390802180993"
+              number: "+12025550112"
       x-amplify-validation-status: validated
   "/v1/numbers/filled_requirements":
     post:
@@ -1645,18 +1644,18 @@ paths:
                       other_data:
                         type: string
             example:
-              number: "+41912470050"
+              number: "+12025550113"
               type: fax
-              country_code: CH
+              country_code: US
               tier: 1
               requirements:
               - requirement_id: 0b42b42a-d827-4b53-a2bb-8eeef919f798
                 type: textual
-                data: '478458786548'
+                data: EXAMPLE-0001
                 other_data: ''
               - requirement_id: 2708e569-696a-4fc7-9305-5fdb3eb9c7dd
                 type: textual
-                data: John doe
+                data: Jane Smith
                 other_data: ''
               - requirement_id: 9ef887b6-7a28-47c3-964e-380680776561
                 type: document
@@ -1665,7 +1664,7 @@ paths:
               - requirement_id: a7d9a3a3-70ed-4cb4-821b-b94e8ea6dc9b
                 type: address
                 data: '3034108885616035274'
-                other_data: Wilerstrasse 3918, Amlikon-Bissegg, Switzerland
+                other_data: 100 Example Street, Example City, CA 90001, US
               - requirement_id: b0197fa1-c2fd-4500-9875-2c658b2396eb
                 type: document
                 data: 811a8f00-41c3-4e2d-8050-58c4c57b2663.pdf
@@ -1684,7 +1683,7 @@ paths:
                 other_data: ''
               - requirement_id: 80b88912-a16a-401d-afe4-28a47d31bf89
                 type: textual
-                data: '6985478521'
+                data: EXAMPLE-0002
                 other_data: ''
               - requirement_id: d28957ae-1170-4b17-919f-e78b5b6dcdba
                 type: document
@@ -3186,10 +3185,10 @@ paths:
                 value: Female
                 key_slug: patient_gender
               - key: Patient Email
-                value: sdfds@fgdfgerrr.com
+                value: jane.carter@example.com
                 key_slug: patient_email
               - key: Patient Phone
-                value: '5553128821'
+                value: '+12025550151'
                 key_slug: patient_phone
       x-amplify-validation-status: pending
       x-excluded: true
@@ -6259,14 +6258,14 @@ components:
           type: string
           description: Destination fax number in E.164 format.
           pattern: "^\\+[1-9][0-9]{1,14}$"
-          example: "+12509997881"
+          example: "+12025550142"
         caller_id:
           type: string
           description: Caller ID or sending fax number in E.164 format. When omitted,
             the value comes from the selected Fax Default or the account's default
             Fax Default.
           pattern: "^\\+[1-9][0-9]{1,14}$"
-          example: "+12513120176"
+          example: "+12025550143"
         template_id:
           type: string
           description: ID of a Fax Default used as the cover-page template. Find it
@@ -6388,13 +6387,13 @@ components:
           type: string
           description: Destination fax number in E.164 format.
           pattern: "^\\+[1-9][0-9]{1,14}$"
-          example: "+12509997881"
+          example: "+12025550142"
         caller_id:
           type: string
           description: Caller ID in E.164 format. When omitted, the account's default
             fax_as value is used.
           pattern: "^\\+[1-9][0-9]{1,14}$"
-          example: "+12513120176"
+          example: "+12025550143"
     ForwardFaxResponse:
       type: object
       additionalProperties: false

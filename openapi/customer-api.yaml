@@ -1071,7 +1071,7 @@ paths:
       tags:
       - Numbers
       operationId: postv1NumbersVerificationCreateAddress
-      summary: Create a verification address
+      summary: Create an address
       description: Creates an address record that can be referenced when satisfying location-based regulatory requirements for a phone number.
       security:
       - bearerAuth: []
@@ -1245,7 +1245,7 @@ paths:
       tags:
       - Numbers
       operationId: postv1NumbersVerificationUploadDidRequirements
-      summary: Submit DID requirements
+      summary: Upload DID requirements
       description: Submits the textual values, uploaded document references, and verification addresses required for regulatory approval of a phone number.
       security:
       - bearerAuth: []
@@ -1293,15 +1293,14 @@ paths:
               - requirement_id: 0b42b42a-d827-4b53-a2bb-8eeef919f798
                 type: address
                 data: '3033482171152074501'
-                other_data: ASDF, Jalan Boulevard Bukit Gading Raya, RT.6/RW.14, West
-                  Kelapa Gading, North Jakarta City, Jakarta, Indonesia
+                other_data: 100 Example Street, Example City, CA 90001, US
               - requirement_id: 1cfde0b1-f85e-4444-9c1a-413cfa3f079f
                 type: document
                 data: e1f76bee-ca67-4553-9839-511074c072ca.pdf
                 other_data: ''
               - requirement_id: 2708e569-696a-4fc7-9305-5fdb3eb9c7dd
                 type: textual
-                data: Test Verification
+                data: EXAMPLE-0003
                 other_data: ''
               - requirement_id: 6d3e2643-efaa-4bd3-8c31-77b6cda1d6a2
                 type: document
@@ -1673,7 +1672,7 @@ paths:
                 other_data: ''
               - requirement_id: bf1cb27c-3693-41af-bbf6-ff4de8d41006
                 type: textual
-                data: john@doe.com
+                data: jane.smith@example.com
                 other_data: ''
               - requirement_id: d3641c72-734e-4421-8bca-510b4137c0c5
                 type: textual
@@ -2440,7 +2439,7 @@ paths:
               required: [id]
             example:
               id: 453
-              name: Test Reseller Group CRSM
+              name: Cardiology Referrals
       x-amplify-validation-status: validated
   "/v1/contacts/group-delete":
     post:
@@ -2755,7 +2754,7 @@ paths:
       tags:
       - Contacts
       operationId: postv1ContactsUploadPatientDoc
-      summary: Upload patient doc
+      summary: Upload a patient document
       description: Uploads a document for use by patient-contact extraction workflows.
       security:
       - bearerAuth: []
@@ -2885,7 +2884,7 @@ paths:
       tags:
       - Contacts
       operationId: postv1ContactsDetails
-      summary: Get contact details
+      summary: Get a contact
       description: |-
         Returns a contact by the encrypted identifier provided by List contacts.
 
@@ -3128,7 +3127,7 @@ paths:
       tags:
       - Contacts
       operationId: postv1ContactsPatientSave
-      summary: Patient save
+      summary: Save a patient
       description: Saves patient contact data produced by an NLP extraction workflow. This route is not currently available on the customer API.
       security:
       - bearerAuth: []
@@ -3430,7 +3429,7 @@ paths:
                     status: 1
                     data:
                     - id: codex_validation_20260905
-                      value: Validation test
+                      value: Referral received
                 empty:
                   summary: Fax without custom fields
                   value:
@@ -4135,7 +4134,7 @@ paths:
       tags:
       - Documents
       operationId: postv1EsignDocumentsByDocumentIdVariables
-      summary: Create Variable
+      summary: Create a variable
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Variables > Create Variable.'
       security:
@@ -4172,8 +4171,8 @@ paths:
                 width:
                   type: integer
             example:
-              name: company_name
-              value: Acme Inc
+              name: practice_name
+              value: Riverside Family Clinic
               page: 1
               x_position: 100
               y_position: 120
@@ -4184,7 +4183,7 @@ paths:
       tags:
       - Documents
       operationId: getv1EsignDocumentsByDocumentIdVariables
-      summary: List Variables
+      summary: List variables
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Variables > List Variables.'
       security:
@@ -4205,7 +4204,7 @@ paths:
       tags:
       - Documents
       operationId: getv1EsignDocumentsByDocumentIdVariablesByVariableId
-      summary: Get Variable
+      summary: Get a variable
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Variables > Get Variable.'
       security:
@@ -4230,7 +4229,7 @@ paths:
       tags:
       - Documents
       operationId: patchv1EsignDocumentsByDocumentIdVariablesByVariableId
-      summary: Update Variable
+      summary: Update a variable
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Variables > Update Variable.'
       security:
@@ -4260,13 +4259,13 @@ paths:
                 value:
                   type: string
             example:
-              value: Acme Corporation
+              value: Riverside Medical Group
       x-amplify-validation-status: pending
     delete:
       tags:
       - Documents
       operationId: deletev1EsignDocumentsByDocumentIdVariablesByVariableId
-      summary: Delete Variable
+      summary: Delete a variable
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Variables > Delete Variable.'
       security:
@@ -4292,7 +4291,7 @@ paths:
       tags:
       - Documents
       operationId: postv1EsignDocumentsByDocumentIdFields
-      summary: Create Fields
+      summary: Create fields
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Fields > Create Fields.'
       security:
@@ -4356,7 +4355,7 @@ paths:
       tags:
       - Documents
       operationId: getv1EsignDocumentsByDocumentIdFields
-      summary: List Fields
+      summary: List fields
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Fields > List Fields.'
       security:
@@ -4376,7 +4375,7 @@ paths:
       tags:
       - Documents
       operationId: patchv1EsignDocumentsByDocumentIdFields
-      summary: Update Fields (Bulk)
+      summary: Update several fields
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Fields > Update Fields (Bulk).'
       security:
@@ -4420,7 +4419,7 @@ paths:
       tags:
       - Documents
       operationId: getv1EsignDocumentsByDocumentIdFieldsByFieldId
-      summary: Get Field
+      summary: Get a field
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Fields > Get Field.'
       security:
@@ -4445,7 +4444,7 @@ paths:
       tags:
       - Documents
       operationId: patchv1EsignDocumentsByDocumentIdFieldsByFieldId
-      summary: Update Field (Single Route)
+      summary: Update a field
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Fields > Update Field (Single Route).'
       security:
@@ -4490,7 +4489,7 @@ paths:
       tags:
       - Documents
       operationId: deletev1EsignDocumentsByDocumentIdFieldsByFieldId
-      summary: Delete Field
+      summary: Delete a field
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Fields > Delete Field.'
       security:
@@ -4516,7 +4515,7 @@ paths:
       tags:
       - Documents
       operationId: postv1EsignDocumentsByDocumentIdFieldsDelete
-      summary: Delete Multiple Fields
+      summary: Delete several fields
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Fields > Delete Multiple Fields.'
       security:
@@ -4634,7 +4633,7 @@ paths:
       tags:
       - Documents
       operationId: getv1EsignDocumentsByDocumentIdTheme
-      summary: Get Theme
+      summary: Get a document theme
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Theme > Get Theme.'
       security:
@@ -4737,7 +4736,7 @@ paths:
       tags:
       - Documents
       operationId: deletev1EsignDocumentsByDocumentIdTheme
-      summary: Delete Theme
+      summary: Delete a document theme
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Theme > Delete Theme.'
       security:
@@ -4758,7 +4757,7 @@ paths:
       tags:
       - Documents
       operationId: postv1EsignDocumentsByDocumentIdFieldRule
-      summary: Create Field Rule
+      summary: Create a field rule
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Field Rules > Create Field Rule.'
       security:
@@ -4813,7 +4812,7 @@ paths:
       tags:
       - Documents
       operationId: getv1EsignDocumentsByDocumentIdFieldRule
-      summary: List Field Rules
+      summary: List field rules
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Field Rules > List Field Rules.'
       security:
@@ -4834,7 +4833,7 @@ paths:
       tags:
       - Documents
       operationId: patchv1EsignDocumentsByDocumentIdFieldRuleByFieldRuleId
-      summary: Update Field Rule
+      summary: Update a field rule
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Field Rules > Update Field Rule.'
       security:
@@ -4909,7 +4908,7 @@ paths:
       tags:
       - Documents
       operationId: deletev1EsignDocumentsByDocumentIdFieldRuleByFieldRuleId
-      summary: Delete Field Rule
+      summary: Delete a field rule
       description: 'Migrated from Customer API v1: Customer eSign Documents > Document
         Field Rules > Delete Field Rule.'
       security:
@@ -4935,7 +4934,7 @@ paths:
       tags:
       - Documents
       operationId: getv1EsignDocuments
-      summary: List Documents
+      summary: List documents
       description: 'Migrated from Customer API v1: Customer eSign Documents > List
         Documents.'
       security:
@@ -4949,7 +4948,7 @@ paths:
       tags:
       - Documents
       operationId: postv1EsignDocuments
-      summary: Create Document
+      summary: Create a document
       description: Creates a document from a PDF and sets who needs to sign it.
       security:
       - bearerAuth: []
@@ -4987,8 +4986,8 @@ paths:
                 due_date:
                   type: string
             example:
-              name: My New Document
-              file: 'base64 converted pdf '
+              name: Patient Intake Form
+              file: 'JVBERi0xLjQKJcfsj6IKNSAwIG9iago8PC9MZW5ndGggNiAwIFI+PgpzdHJlYW0K...'
               has_sign_order: true
               users:
               - email: signer@example.com
@@ -5023,7 +5022,7 @@ paths:
       tags:
       - Documents
       operationId: patchv1EsignDocumentsByDocumentId
-      summary: Update Document
+      summary: Update a document
       description: 'Migrated from Customer API v1: Customer eSign Documents > Update
         Document.'
       security:
@@ -5096,7 +5095,7 @@ paths:
       tags:
       - Documents
       operationId: deletev1EsignDocumentsByDocumentId
-      summary: Delete Document
+      summary: Delete a document
       description: 'Migrated from Customer API v1: Customer eSign Documents > Delete
         Document.'
       security:
@@ -5117,7 +5116,7 @@ paths:
       tags:
       - Documents
       operationId: postv1EsignDocumentsByDocumentIdSend
-      summary: Send Document
+      summary: Send a document
       description: 'Migrated from Customer API v1: Customer eSign Documents > Send
         Document.'
       security:
@@ -5158,7 +5157,7 @@ paths:
       tags:
       - Documents
       operationId: getv1EsignDocumentsByDocumentIdDownload
-      summary: Download Document
+      summary: Download a document
       description: 'Migrated from Customer API v1: Customer eSign Documents > Download
         Document.'
       security:
@@ -5179,7 +5178,7 @@ paths:
       tags:
       - Documents
       operationId: deletev1EsignDocumentsByDocumentIdPagesByPageNumber
-      summary: Delete Document Page
+      summary: Delete a document page
       description: 'Migrated from Customer API v1: Customer eSign Documents > Delete
         Document Page.'
       security:
@@ -5205,7 +5204,7 @@ paths:
       tags:
       - Templates
       operationId: postv1EsignTemplatesByTemplateIdVariables
-      summary: Create Template Variable
+      summary: Create a template variable
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Variables > Create Template Variable.'
       security:
@@ -5232,14 +5231,14 @@ paths:
                 value:
                   type: string
             example:
-              name: company_name
-              value: Acme Inc
+              name: practice_name
+              value: Riverside Family Clinic
       x-amplify-validation-status: pending
     get:
       tags:
       - Templates
       operationId: getv1EsignTemplatesByTemplateIdVariables
-      summary: List Template Variables
+      summary: List template variables
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Variables > List Template Variables.'
       security:
@@ -5260,7 +5259,7 @@ paths:
       tags:
       - Templates
       operationId: getv1EsignTemplatesByTemplateIdVariablesByTemplateVariableId
-      summary: Get Template Variable
+      summary: Get a template variable
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Variables > Get Template Variable.'
       security:
@@ -5285,7 +5284,7 @@ paths:
       tags:
       - Templates
       operationId: patchv1EsignTemplatesByTemplateIdVariablesByTemplateVariableId
-      summary: Update Template Variable
+      summary: Update a template variable
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Variables > Update Template Variable.'
       security:
@@ -5315,13 +5314,13 @@ paths:
                 value:
                   type: string
             example:
-              value: Acme Corporation
+              value: Riverside Medical Group
       x-amplify-validation-status: pending
     delete:
       tags:
       - Templates
       operationId: deletev1EsignTemplatesByTemplateIdVariablesByTemplateVariableId
-      summary: Delete Template Variable
+      summary: Delete a template variable
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Variables > Delete Template Variable.'
       security:
@@ -5430,7 +5429,7 @@ paths:
       tags:
       - Templates
       operationId: getv1EsignTemplatesByTemplateIdTheme
-      summary: Get Template Theme
+      summary: Get a template theme
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Theme > Get Template Theme.'
       security:
@@ -5490,7 +5489,7 @@ paths:
       tags:
       - Templates
       operationId: deletev1EsignTemplatesByTemplateIdTheme
-      summary: Delete Template Theme
+      summary: Delete a template theme
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Theme > Delete Template Theme.'
       security:
@@ -5511,7 +5510,7 @@ paths:
       tags:
       - Templates
       operationId: postv1EsignTemplatesByTemplateIdFields
-      summary: Create Template Fields
+      summary: Create template fields
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Fields > Create Template Fields.'
       security:
@@ -5575,7 +5574,7 @@ paths:
       tags:
       - Templates
       operationId: getv1EsignTemplatesByTemplateIdFields
-      summary: List Template Fields
+      summary: List template fields
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Fields > List Template Fields.'
       security:
@@ -5595,7 +5594,7 @@ paths:
       tags:
       - Templates
       operationId: patchv1EsignTemplatesByTemplateIdFields
-      summary: Update Template Fields (Bulk)
+      summary: Update several template fields
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Fields > Update Template Fields (Bulk).'
       security:
@@ -5636,7 +5635,7 @@ paths:
       tags:
       - Templates
       operationId: getv1EsignTemplatesByTemplateIdFieldsByFieldTemplateId
-      summary: Get Template Field
+      summary: Get a template field
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Fields > Get Template Field.'
       security:
@@ -5661,7 +5660,7 @@ paths:
       tags:
       - Templates
       operationId: patchv1EsignTemplatesByTemplateIdFieldsByFieldTemplateId
-      summary: Update Template Field (Single Route)
+      summary: Update a template field
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Fields > Update Template Field (Single Route).'
       security:
@@ -5706,7 +5705,7 @@ paths:
       tags:
       - Templates
       operationId: deletev1EsignTemplatesByTemplateIdFieldsByFieldTemplateId
-      summary: Delete Template Field
+      summary: Delete a template field
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Fields > Delete Template Field.'
       security:
@@ -5732,7 +5731,7 @@ paths:
       tags:
       - Templates
       operationId: postv1EsignTemplatesByTemplateIdFieldsDelete
-      summary: Delete Multiple Template Fields
+      summary: Delete several template fields
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Fields > Delete Multiple Template Fields.'
       security:
@@ -5767,7 +5766,7 @@ paths:
       tags:
       - Templates
       operationId: postv1EsignTemplatesByTemplateIdFieldRule
-      summary: Create Template Field Rule
+      summary: Create a template field rule
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Field Rules > Create Template Field Rule.'
       security:
@@ -5822,7 +5821,7 @@ paths:
       tags:
       - Templates
       operationId: getv1EsignTemplatesByTemplateIdFieldRule
-      summary: List Template Field Rules
+      summary: List template field rules
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Field Rules > List Template Field Rules.'
       security:
@@ -5843,7 +5842,7 @@ paths:
       tags:
       - Templates
       operationId: patchv1EsignTemplatesByTemplateIdFieldRuleByTemplateFieldRuleId
-      summary: Update Template Field Rule
+      summary: Update a template field rule
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Field Rules > Update Template Field Rule.'
       security:
@@ -5897,7 +5896,7 @@ paths:
       tags:
       - Templates
       operationId: deletev1EsignTemplatesByTemplateIdFieldRuleByTemplateFieldRuleId
-      summary: Delete Template Field Rule
+      summary: Delete a template field rule
       description: 'Migrated from Customer API v1: Customer eSign Templates > Template
         Field Rules > Delete Template Field Rule.'
       security:
@@ -5923,7 +5922,7 @@ paths:
       tags:
       - Templates
       operationId: getv1EsignTemplates
-      summary: List Templates
+      summary: List templates
       description: 'Migrated from Customer API v1: Customer eSign Templates > List
         Templates.'
       security:
@@ -5937,7 +5936,7 @@ paths:
       tags:
       - Templates
       operationId: postv1EsignTemplates
-      summary: Create Template
+      summary: Create a template
       description: 'Migrated from Customer API v1: Customer eSign Templates > Create
         Template.'
       security:
@@ -5963,7 +5962,7 @@ paths:
                     type: string
             example:
               name: check temp
-              file: 'base64 converted pdf '
+              file: 'JVBERi0xLjQKJcfsj6IKNSAwIG9iago8PC9MZW5ndGggNiAwIFI+PgpzdHJlYW0K...'
               signers:
               - CEO
               - DEV
@@ -5993,7 +5992,7 @@ paths:
       tags:
       - Templates
       operationId: patchv1EsignTemplatesByTemplateId
-      summary: Update Template
+      summary: Update a template
       description: 'Migrated from Customer API v1: Customer eSign Templates > Update
         Template.'
       security:
@@ -6113,7 +6112,7 @@ paths:
       tags:
       - Templates
       operationId: deletev1EsignTemplatesByTemplateId
-      summary: Delete Template
+      summary: Delete a template
       description: 'Migrated from Customer API v1: Customer eSign Templates > Delete
         Template.'
       security:
@@ -6134,7 +6133,7 @@ paths:
       tags:
       - Templates
       operationId: deletev1EsignTemplatesByTemplateIdPagesByPageNumber
-      summary: Delete Template Page
+      summary: Delete a template page
       description: 'Migrated from Customer API v1: Customer eSign Templates > Delete
         Template Page.'
       security:
@@ -6294,7 +6293,7 @@ components:
         subject:
           type: string
           description: Fax subject.
-          example: Test Subject
+          example: Patient records request
         from_name:
           type: string
           description: Sender name.

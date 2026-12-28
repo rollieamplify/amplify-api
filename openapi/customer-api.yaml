@@ -2131,7 +2131,7 @@ paths:
             example:
               job_id: 01KKXJYK63GH7CX01FFJZ7M61N
               emails:
-              - web55@moontechnolabs.com
+              - jane.smith@example.com
       x-amplify-validation-status: validated
   "/v1/faxes/unassign":
     post:
@@ -2179,7 +2179,7 @@ paths:
             example:
               job_id: 01KKXJYK63GH7CX01FFJZ7M61N
               emails:
-              - web55@moontechnolabs.com
+              - jane.smith@example.com
       x-amplify-validation-status: validated
   "/v1/ai/process":
     post:

@@ -302,6 +302,19 @@ paths:
               example:
                 status: 0
                 message: Internal Server Error
+      parameters:
+      - name: limit
+        in: query
+        required: false
+        schema:
+          type: integer
+        description: Maximum number of sent faxes to return.
+      - name: cursor
+        in: query
+        required: false
+        schema:
+          type: string
+        description: Cursor used to request another page of results.
       requestBody:
         required: true
         content:

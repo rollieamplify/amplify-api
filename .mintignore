@@ -9,3 +9,6 @@ drafts/
 # Legacy generated artifact. Mintlify must resolve endpoint pages from the
 # canonical OpenAPI YAML configured in docs.json.
 openapi/customer-api.json
+
+# Internal migration notes. Keep in the repo, but do not publish.
+CUSTOMER_API_MIGRATION_REPORT.md

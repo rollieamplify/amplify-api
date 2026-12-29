@@ -1,7 +1,7 @@
 ---
 title: "Upload a lab document"
-description: "Customer API v1 endpoint."
+description: "Uploads a lab document and returns its `doc_id`."
 openapi: "POST /v1/contacts/upload-lab-doc"
 ---
 
-Upload a lab document. Authenticate with a Bearer access token unless the endpoint is the authentication token exchange.
+Provide the document in exactly one of `file`, `file_data`, or `file_url`. To add the document to an existing lab data record, pass its `lab_data_id`.

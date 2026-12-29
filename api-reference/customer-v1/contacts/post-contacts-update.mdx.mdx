@@ -1,7 +1,9 @@
 ---
 title: "Update a contact"
-description: "Customer API v1 endpoint."
+description: "Replaces the supported profile, preference, group, custom-field, and patient values of an existing contact."
 openapi: "POST /v1/contacts/update"
 ---
 
-Update a contact. Authenticate with a Bearer access token unless the endpoint is the authentication token exchange.
+Pass the encrypted contact `id` returned by List contacts. The request accepts the same fields as Create a contact.
+
+For patient contacts, use `documents` to add or update attached documents and `documents_delete` to remove documents by `doc_id`.

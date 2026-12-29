@@ -1,7 +1,7 @@
 ---
 title: "Get a contact"
-description: "Customer API v1 endpoint."
+description: "Returns a contact by the encrypted identifier provided by List contacts."
 openapi: "POST /v1/contacts/details"
 ---
 
-Details. Authenticate with a Bearer access token unless the endpoint is the authentication token exchange.
+Patient contacts include demographic, contact preference, insurance, and document fields. Each item in `contact_documents` includes a temporary `document_url` that expires after one hour.

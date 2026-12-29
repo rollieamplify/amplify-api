@@ -1033,14 +1033,13 @@ paths:
       - Manage Faxes
       operationId: postv1Report
       summary: Generate a fax report
-      description: 'Migrated from Customer API v1: Send Fax > Fax Report.'
+      description: Generates a fax report for a date range.
       x-excluded: true
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
         '404':
           description: The current implementation returned an opaque error payload.
           content:
@@ -1250,8 +1249,7 @@ paths:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
           content:
             application/json:
               schema:
@@ -2185,7 +2183,7 @@ paths:
       - Fax
       operationId: postv1AiProcess
       summary: Request OCR and NLP processing
-      description: 'Migrated from Customer API v1: OCR & NLP > Request OCR & NLP.'
+      description: Requests OCR or NLP processing for a fax.
       security:
       - bearerAuth: []
       responses:
@@ -3870,7 +3868,7 @@ paths:
       - Workspace
       operationId: postv1AutomationsCreate
       summary: Create an automation
-      description: 'Migrated from Customer API v1: Automations > Create.'
+      description: Creates an automation.
       security:
       - bearerAuth: []
       responses:
@@ -4134,14 +4132,12 @@ paths:
       - Documents
       operationId: postv1EsignDocumentsByDocumentIdVariables
       summary: Create a variable
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Variables > Create Variable.'
+      description: Adds a variable to a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4183,14 +4179,12 @@ paths:
       - Documents
       operationId: getv1EsignDocumentsByDocumentIdVariables
       summary: List variables
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Variables > List Variables.'
+      description: Returns all variables on a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4204,14 +4198,12 @@ paths:
       - Documents
       operationId: getv1EsignDocumentsByDocumentIdVariablesByVariableId
       summary: Get a variable
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Variables > Get Variable.'
+      description: Returns one variable from a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4229,14 +4221,12 @@ paths:
       - Documents
       operationId: patchv1EsignDocumentsByDocumentIdVariablesByVariableId
       summary: Update a variable
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Variables > Update Variable.'
+      description: Updates the value of a variable on a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4265,14 +4255,12 @@ paths:
       - Documents
       operationId: deletev1EsignDocumentsByDocumentIdVariablesByVariableId
       summary: Delete a variable
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Variables > Delete Variable.'
+      description: Deletes a variable from a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4291,14 +4279,12 @@ paths:
       - Documents
       operationId: postv1EsignDocumentsByDocumentIdFields
       summary: Create fields
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Fields > Create Fields.'
+      description: Adds one or more fields to a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4355,14 +4341,12 @@ paths:
       - Documents
       operationId: getv1EsignDocumentsByDocumentIdFields
       summary: List fields
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Fields > List Fields.'
+      description: Returns all fields on a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4375,14 +4359,12 @@ paths:
       - Documents
       operationId: patchv1EsignDocumentsByDocumentIdFields
       summary: Update several fields
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Fields > Update Fields (Bulk).'
+      description: Updates several fields on a document in one request.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4419,14 +4401,12 @@ paths:
       - Documents
       operationId: getv1EsignDocumentsByDocumentIdFieldsByFieldId
       summary: Get a field
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Fields > Get Field.'
+      description: Returns the details of one field on a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4444,14 +4424,12 @@ paths:
       - Documents
       operationId: patchv1EsignDocumentsByDocumentIdFieldsByFieldId
       summary: Update a field
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Fields > Update Field (Single Route).'
+      description: Updates one field on a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4489,14 +4467,12 @@ paths:
       - Documents
       operationId: deletev1EsignDocumentsByDocumentIdFieldsByFieldId
       summary: Delete a field
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Fields > Delete Field.'
+      description: Deletes one field from a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4515,14 +4491,12 @@ paths:
       - Documents
       operationId: postv1EsignDocumentsByDocumentIdFieldsDelete
       summary: Delete several fields
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Fields > Delete Multiple Fields.'
+      description: Deletes several fields from a document in one request.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4550,14 +4524,12 @@ paths:
       - Documents
       operationId: postv1EsignDocumentsByDocumentIdTheme
       summary: Create document theme
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Theme > Save Theme (POST).'
+      description: Creates a theme for a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4633,14 +4605,12 @@ paths:
       - Documents
       operationId: getv1EsignDocumentsByDocumentIdTheme
       summary: Get a document theme
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Theme > Get Theme.'
+      description: Returns the theme applied to a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4653,14 +4623,12 @@ paths:
       - Documents
       operationId: patchv1EsignDocumentsByDocumentIdTheme
       summary: Update document theme
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Theme > Save Theme (PATCH).'
+      description: Updates the theme of a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4736,14 +4704,12 @@ paths:
       - Documents
       operationId: deletev1EsignDocumentsByDocumentIdTheme
       summary: Delete a document theme
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Theme > Delete Theme.'
+      description: Deletes the theme from a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4757,14 +4723,12 @@ paths:
       - Documents
       operationId: postv1EsignDocumentsByDocumentIdFieldRule
       summary: Create a field rule
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Field Rules > Create Field Rule.'
+      description: Creates a rule that shows other fields on a document based on a field's value.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4812,14 +4776,12 @@ paths:
       - Documents
       operationId: getv1EsignDocumentsByDocumentIdFieldRule
       summary: List field rules
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Field Rules > List Field Rules.'
+      description: Returns the field rules set on a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4833,14 +4795,12 @@ paths:
       - Documents
       operationId: patchv1EsignDocumentsByDocumentIdFieldRuleByFieldRuleId
       summary: Update a field rule
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Field Rules > Update Field Rule.'
+      description: Updates an existing field rule on a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4908,14 +4868,12 @@ paths:
       - Documents
       operationId: deletev1EsignDocumentsByDocumentIdFieldRuleByFieldRuleId
       summary: Delete a field rule
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Field Rules > Delete Field Rule.'
+      description: Deletes a field rule from a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -4934,14 +4892,12 @@ paths:
       - Documents
       operationId: getv1EsignDocuments
       summary: List documents
-      description: 'Migrated from Customer API v1: Customer eSign Documents > List
-        Documents.'
+      description: Returns the documents in your account.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       x-amplify-validation-status: pending
     post:
       tags:
@@ -5002,14 +4958,12 @@ paths:
       - Documents
       operationId: getv1EsignDocumentsByDocumentId
       summary: Get document status
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Document
-        Status.'
+      description: Returns the current status of a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -5022,14 +4976,12 @@ paths:
       - Documents
       operationId: patchv1EsignDocumentsByDocumentId
       summary: Update a document
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Update
-        Document.'
+      description: Updates the details and settings of a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -5095,14 +5047,12 @@ paths:
       - Documents
       operationId: deletev1EsignDocumentsByDocumentId
       summary: Delete a document
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Delete
-        Document.'
+      description: Deletes a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -5116,14 +5066,12 @@ paths:
       - Documents
       operationId: postv1EsignDocumentsByDocumentIdSend
       summary: Send a document
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Send
-        Document.'
+      description: Sends the document to its signers by email.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -5157,14 +5105,12 @@ paths:
       - Documents
       operationId: getv1EsignDocumentsByDocumentIdDownload
       summary: Download a document
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Download
-        Document.'
+      description: Downloads the document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -5178,14 +5124,12 @@ paths:
       - Documents
       operationId: deletev1EsignDocumentsByDocumentIdPagesByPageNumber
       summary: Delete a document page
-      description: 'Migrated from Customer API v1: Customer eSign Documents > Delete
-        Document Page.'
+      description: Deletes one page from a document.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: documentId
         in: path
@@ -5204,14 +5148,12 @@ paths:
       - Templates
       operationId: postv1EsignTemplatesByTemplateIdVariables
       summary: Create a template variable
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Variables > Create Template Variable.'
+      description: Adds a variable to a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5238,14 +5180,12 @@ paths:
       - Templates
       operationId: getv1EsignTemplatesByTemplateIdVariables
       summary: List template variables
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Variables > List Template Variables.'
+      description: Returns all variables on a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5259,14 +5199,12 @@ paths:
       - Templates
       operationId: getv1EsignTemplatesByTemplateIdVariablesByTemplateVariableId
       summary: Get a template variable
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Variables > Get Template Variable.'
+      description: Returns one variable from a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5284,14 +5222,12 @@ paths:
       - Templates
       operationId: patchv1EsignTemplatesByTemplateIdVariablesByTemplateVariableId
       summary: Update a template variable
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Variables > Update Template Variable.'
+      description: Updates the value of a variable on a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5320,14 +5256,12 @@ paths:
       - Templates
       operationId: deletev1EsignTemplatesByTemplateIdVariablesByTemplateVariableId
       summary: Delete a template variable
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Variables > Delete Template Variable.'
+      description: Deletes a variable from a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5346,14 +5280,12 @@ paths:
       - Templates
       operationId: postv1EsignTemplatesByTemplateIdTheme
       summary: Create template theme
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Theme > Save Template Theme (POST).'
+      description: Creates a theme for a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5429,14 +5361,12 @@ paths:
       - Templates
       operationId: getv1EsignTemplatesByTemplateIdTheme
       summary: Get a template theme
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Theme > Get Template Theme.'
+      description: Returns the theme applied to a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5449,14 +5379,12 @@ paths:
       - Templates
       operationId: patchv1EsignTemplatesByTemplateIdTheme
       summary: Update template theme
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Theme > Save Template Theme (PATCH).'
+      description: Updates the theme of a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5489,14 +5417,12 @@ paths:
       - Templates
       operationId: deletev1EsignTemplatesByTemplateIdTheme
       summary: Delete a template theme
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Theme > Delete Template Theme.'
+      description: Deletes the theme from a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5510,14 +5436,12 @@ paths:
       - Templates
       operationId: postv1EsignTemplatesByTemplateIdFields
       summary: Create template fields
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Fields > Create Template Fields.'
+      description: Adds one or more fields to a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5574,14 +5498,12 @@ paths:
       - Templates
       operationId: getv1EsignTemplatesByTemplateIdFields
       summary: List template fields
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Fields > List Template Fields.'
+      description: Returns all fields on a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5594,14 +5516,12 @@ paths:
       - Templates
       operationId: patchv1EsignTemplatesByTemplateIdFields
       summary: Update several template fields
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Fields > Update Template Fields (Bulk).'
+      description: Updates several fields on a template in one request.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5635,14 +5555,12 @@ paths:
       - Templates
       operationId: getv1EsignTemplatesByTemplateIdFieldsByFieldTemplateId
       summary: Get a template field
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Fields > Get Template Field.'
+      description: Returns the details of one field on a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5660,14 +5578,12 @@ paths:
       - Templates
       operationId: patchv1EsignTemplatesByTemplateIdFieldsByFieldTemplateId
       summary: Update a template field
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Fields > Update Template Field (Single Route).'
+      description: Updates one field on a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5705,14 +5621,12 @@ paths:
       - Templates
       operationId: deletev1EsignTemplatesByTemplateIdFieldsByFieldTemplateId
       summary: Delete a template field
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Fields > Delete Template Field.'
+      description: Deletes one field from a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5731,14 +5645,12 @@ paths:
       - Templates
       operationId: postv1EsignTemplatesByTemplateIdFieldsDelete
       summary: Delete several template fields
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Fields > Delete Multiple Template Fields.'
+      description: Deletes several fields from a template in one request.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5766,14 +5678,12 @@ paths:
       - Templates
       operationId: postv1EsignTemplatesByTemplateIdFieldRule
       summary: Create a template field rule
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Field Rules > Create Template Field Rule.'
+      description: Creates a rule that shows other fields on a template based on a field's value.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5821,14 +5731,12 @@ paths:
       - Templates
       operationId: getv1EsignTemplatesByTemplateIdFieldRule
       summary: List template field rules
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Field Rules > List Template Field Rules.'
+      description: Returns the field rules set on a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5842,14 +5750,12 @@ paths:
       - Templates
       operationId: patchv1EsignTemplatesByTemplateIdFieldRuleByTemplateFieldRuleId
       summary: Update a template field rule
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Field Rules > Update Template Field Rule.'
+      description: Updates an existing field rule on a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5896,14 +5802,12 @@ paths:
       - Templates
       operationId: deletev1EsignTemplatesByTemplateIdFieldRuleByTemplateFieldRuleId
       summary: Delete a template field rule
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Field Rules > Delete Template Field Rule.'
+      description: Deletes a field rule from a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5922,28 +5826,24 @@ paths:
       - Templates
       operationId: getv1EsignTemplates
       summary: List templates
-      description: 'Migrated from Customer API v1: Customer eSign Templates > List
-        Templates.'
+      description: Returns the templates in your account.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       x-amplify-validation-status: pending
     post:
       tags:
       - Templates
       operationId: postv1EsignTemplates
       summary: Create a template
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Create
-        Template.'
+      description: Creates a reusable template from a PDF.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       requestBody:
         required: false
         content:
@@ -5972,14 +5872,12 @@ paths:
       - Templates
       operationId: getv1EsignTemplatesByTemplateId
       summary: Get template details
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Template
-        Details.'
+      description: Returns the details of a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -5992,14 +5890,12 @@ paths:
       - Templates
       operationId: patchv1EsignTemplatesByTemplateId
       summary: Update a template
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Update
-        Template.'
+      description: Updates the details and settings of a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -6112,14 +6008,12 @@ paths:
       - Templates
       operationId: deletev1EsignTemplatesByTemplateId
       summary: Delete a template
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Delete
-        Template.'
+      description: Deletes a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path
@@ -6133,14 +6027,12 @@ paths:
       - Templates
       operationId: deletev1EsignTemplatesByTemplateIdPagesByPageNumber
       summary: Delete a template page
-      description: 'Migrated from Customer API v1: Customer eSign Templates > Delete
-        Template Page.'
+      description: Deletes one page from a template.
       security:
       - bearerAuth: []
       responses:
         '200':
-          description: Successful response. Response body was not included in the
-            source collection.
+          description: Successful response.
       parameters:
       - name: templateId
         in: path

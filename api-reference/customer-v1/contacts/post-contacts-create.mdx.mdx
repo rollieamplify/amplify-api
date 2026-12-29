@@ -1,7 +1,9 @@
 ---
 title: "Create a contact"
-description: "Customer API v1 endpoint."
+description: "Creates an individual, organization, or patient contact in the authenticated workspace."
 openapi: "POST /v1/contacts/create"
 ---
 
-Create a contact. Authenticate with a Bearer access token unless the endpoint is the authentication token exchange.
+Set `type` to choose the contact type. All contact types accept the common fields. Organization contacts also accept the organization fields, individual contacts accept the individual fields, and patient contacts accept the patient demographic, contact preference, insurance, and document fields.
+
+To attach documents to a patient contact, upload each file first and pass the returned `doc_id` in `documents`.

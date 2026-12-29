@@ -1961,12 +1961,14 @@ paths:
             schema:
               type: object
               additionalProperties: false
-              required: [number_id, order_id, marked_as]
+              required: [number_id, order_id]
               properties:
                 order_id:
                   type: string
                 marked_as:
                   type: string
+                  enum: [Done, Not Done]
+                  description: Optional. Returns only faxes with this status.
                 number_id:
                   type: string
             example:

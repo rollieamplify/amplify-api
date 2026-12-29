@@ -10,6 +10,7 @@ Before you begin, you need:
 - An Amplify account with API access
 - An Amplify API key
 - A command-line HTTP client such as `curl`
+- `jq`, a command-line tool for reading JSON ([https://jqlang.org](https://jqlang.org))
 
 <Warning>
   Keep the API key and access token secret. Never expose either credential in browser code, public repositories, or client-side applications.
@@ -54,6 +55,14 @@ Before you begin, you need:
     ```bash
     export AMPLIFY_ACCESS_TOKEN=$(echo "$TOKEN_RESPONSE" | jq -r '.data.access_token')
     ```
+
+    Check that you have a token:
+
+    ```bash
+    echo $AMPLIFY_ACCESS_TOKEN
+    ```
+
+    If it says `null`, your API key is wrong.
   </Step>
 
   <Step title="Make your first API request">

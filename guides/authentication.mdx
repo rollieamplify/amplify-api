@@ -114,7 +114,11 @@ The header must contain the word `Bearer`, followed by one space and the access 
 
 Access tokens expire after `expires_in` seconds (24 hours).
 
-Refresh-token behavior has not been confirmed. Design your integration so it can request another access token using the API key when necessary, and avoid generating a token before every API request.
+Access tokens cannot be refreshed. When a token expires, request a new one with your API key.
+
+- Store the token and reuse it until it expires. Do not request a new token for every API call.
+- Request a new token a few minutes before `expires_in` runs out.
+- If a request returns `401`, request a new token and retry once.
 
 ## Troubleshooting authentication
 

@@ -5,6 +5,8 @@ description: "Protect webhook endpoints while signature verification is unavaila
 
 Amplify v1 does not currently sign webhook requests. You cannot cryptographically verify that a request originated from Amplify.
 
+Turn on **URL Authentication** when you add a webhook. Amplify then sends your username and password with every webhook request using HTTP Basic authentication, so your endpoint can reject requests that do not include them.
+
 Until signatures are available:
 
 - Use HTTPS only.

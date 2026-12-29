@@ -27,3 +27,5 @@ Errors return a `status` and a human-readable `message`. Check the HTTP status c
 | `504` | An upstream dependency timed out. |
 
 Retry `429` and transient `5xx` responses only after the indicated delay and with exponential backoff.
+
+Amplify does not support idempotency keys. If a Send a fax request times out, do not resend straight away. First call [List sent faxes](/api-reference/customer-v1/fax-send-and-manage-faxes/post-faxes-lists.mdx) to check if the fax was already sent.

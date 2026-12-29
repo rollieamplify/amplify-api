@@ -209,18 +209,16 @@
         ]
       },
       {
-        "group": "Documents",
+        "group": "Collect: Documents",
         "pages": [
-          {
-            "group": "Variables",
-            "pages": [
-              "api-reference/customer-v1/collect-documents-document-variables/post-esign-documents-documentid-variables.mdx",
-              "api-reference/customer-v1/collect-documents-document-variables/get-esign-documents-documentid-variables.mdx",
-              "api-reference/customer-v1/collect-documents-document-variables/get-esign-documents-documentid-variables-variableid.mdx",
-              "api-reference/customer-v1/collect-documents-document-variables/patch-esign-documents-documentid-variables-variableid.mdx",
-              "api-reference/customer-v1/collect-documents-document-variables/delete-esign-documents-documentid-variables-variableid.mdx"
-            ]
-          },
+          "api-reference/customer-v1/collect-documents/post-esign-documents.mdx",
+          "api-reference/customer-v1/collect-documents/get-esign-documents.mdx",
+          "api-reference/customer-v1/collect-documents/get-esign-documents-documentid.mdx",
+          "api-reference/customer-v1/collect-documents/patch-esign-documents-documentid.mdx",
+          "api-reference/customer-v1/collect-documents/post-esign-documents-documentid-send.mdx",
+          "api-reference/customer-v1/collect-documents/get-esign-documents-documentid-download.mdx",
+          "api-reference/customer-v1/collect-documents/delete-esign-documents-documentid.mdx",
+          "api-reference/customer-v1/collect-documents/delete-esign-documents-documentid-pages-pagenumber.mdx",
           {
             "group": "Fields",
             "pages": [
@@ -234,15 +232,6 @@
             ]
           },
           {
-            "group": "Theme",
-            "pages": [
-              "api-reference/customer-v1/collect-documents-document-theme/post-esign-documents-documentid-theme.mdx",
-              "api-reference/customer-v1/collect-documents-document-theme/get-esign-documents-documentid-theme.mdx",
-              "api-reference/customer-v1/collect-documents-document-theme/patch-esign-documents-documentid-theme.mdx",
-              "api-reference/customer-v1/collect-documents-document-theme/delete-esign-documents-documentid-theme.mdx"
-            ]
-          },
-          {
             "group": "Field rules",
             "pages": [
               "api-reference/customer-v1/collect-documents-document-field-rules/post-esign-documents-documentid-field-rule.mdx",
@@ -252,42 +241,35 @@
             ]
           },
           {
-            "group": "Document operations",
-            "pages": [
-              "api-reference/customer-v1/collect-documents/get-esign-documents.mdx",
-              "api-reference/customer-v1/collect-documents/post-esign-documents.mdx",
-              "api-reference/customer-v1/collect-documents/get-esign-documents-documentid.mdx",
-              "api-reference/customer-v1/collect-documents/patch-esign-documents-documentid.mdx",
-              "api-reference/customer-v1/collect-documents/post-esign-documents-documentid-send.mdx",
-              "api-reference/customer-v1/collect-documents/get-esign-documents-documentid-download.mdx",
-              "api-reference/customer-v1/collect-documents/delete-esign-documents-documentid.mdx",
-              "api-reference/customer-v1/collect-documents/delete-esign-documents-documentid-pages-pagenumber.mdx"
-            ]
-          }
-        ]
-      },
-      {
-        "group": "Templates",
-        "pages": [
-          {
             "group": "Variables",
             "pages": [
-              "api-reference/customer-v1/collect-templates-template-variables/post-esign-templates-templateid-variables.mdx",
-              "api-reference/customer-v1/collect-templates-template-variables/get-esign-templates-templateid-variables.mdx",
-              "api-reference/customer-v1/collect-templates-template-variables/get-esign-templates-templateid-variables-templatevariableid.mdx",
-              "api-reference/customer-v1/collect-templates-template-variables/patch-esign-templates-templateid-variables-templatevariableid.mdx",
-              "api-reference/customer-v1/collect-templates-template-variables/delete-esign-templates-templateid-variables-templatevariableid.mdx"
+              "api-reference/customer-v1/collect-documents-document-variables/post-esign-documents-documentid-variables.mdx",
+              "api-reference/customer-v1/collect-documents-document-variables/get-esign-documents-documentid-variables.mdx",
+              "api-reference/customer-v1/collect-documents-document-variables/get-esign-documents-documentid-variables-variableid.mdx",
+              "api-reference/customer-v1/collect-documents-document-variables/patch-esign-documents-documentid-variables-variableid.mdx",
+              "api-reference/customer-v1/collect-documents-document-variables/delete-esign-documents-documentid-variables-variableid.mdx"
             ]
           },
           {
             "group": "Theme",
             "pages": [
-              "api-reference/customer-v1/collect-templates-template-theme/post-esign-templates-templateid-theme.mdx",
-              "api-reference/customer-v1/collect-templates-template-theme/get-esign-templates-templateid-theme.mdx",
-              "api-reference/customer-v1/collect-templates-template-theme/patch-esign-templates-templateid-theme.mdx",
-              "api-reference/customer-v1/collect-templates-template-theme/delete-esign-templates-templateid-theme.mdx"
+              "api-reference/customer-v1/collect-documents-document-theme/post-esign-documents-documentid-theme.mdx",
+              "api-reference/customer-v1/collect-documents-document-theme/get-esign-documents-documentid-theme.mdx",
+              "api-reference/customer-v1/collect-documents-document-theme/patch-esign-documents-documentid-theme.mdx",
+              "api-reference/customer-v1/collect-documents-document-theme/delete-esign-documents-documentid-theme.mdx"
             ]
-          },
+          }
+        ]
+      },
+      {
+        "group": "Collect: Templates",
+        "pages": [
+          "api-reference/customer-v1/collect-templates/post-esign-templates.mdx",
+          "api-reference/customer-v1/collect-templates/get-esign-templates.mdx",
+          "api-reference/customer-v1/collect-templates/get-esign-templates-templateid.mdx",
+          "api-reference/customer-v1/collect-templates/patch-esign-templates-templateid.mdx",
+          "api-reference/customer-v1/collect-templates/delete-esign-templates-templateid.mdx",
+          "api-reference/customer-v1/collect-templates/delete-esign-templates-templateid-pages-pagenumber.mdx",
           {
             "group": "Fields",
             "pages": [
@@ -310,14 +292,22 @@
             ]
           },
           {
-            "group": "Template operations",
+            "group": "Variables",
             "pages": [
-              "api-reference/customer-v1/collect-templates/get-esign-templates.mdx",
-              "api-reference/customer-v1/collect-templates/post-esign-templates.mdx",
-              "api-reference/customer-v1/collect-templates/get-esign-templates-templateid.mdx",
-              "api-reference/customer-v1/collect-templates/patch-esign-templates-templateid.mdx",
-              "api-reference/customer-v1/collect-templates/delete-esign-templates-templateid.mdx",
-              "api-reference/customer-v1/collect-templates/delete-esign-templates-templateid-pages-pagenumber.mdx"
+              "api-reference/customer-v1/collect-templates-template-variables/post-esign-templates-templateid-variables.mdx",
+              "api-reference/customer-v1/collect-templates-template-variables/get-esign-templates-templateid-variables.mdx",
+              "api-reference/customer-v1/collect-templates-template-variables/get-esign-templates-templateid-variables-templatevariableid.mdx",
+              "api-reference/customer-v1/collect-templates-template-variables/patch-esign-templates-templateid-variables-templatevariableid.mdx",
+              "api-reference/customer-v1/collect-templates-template-variables/delete-esign-templates-templateid-variables-templatevariableid.mdx"
+            ]
+          },
+          {
+            "group": "Theme",
+            "pages": [
+              "api-reference/customer-v1/collect-templates-template-theme/post-esign-templates-templateid-theme.mdx",
+              "api-reference/customer-v1/collect-templates-template-theme/get-esign-templates-templateid-theme.mdx",
+              "api-reference/customer-v1/collect-templates-template-theme/patch-esign-templates-templateid-theme.mdx",
+              "api-reference/customer-v1/collect-templates-template-theme/delete-esign-templates-templateid-theme.mdx"
             ]
           }
         ]

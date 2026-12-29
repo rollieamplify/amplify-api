@@ -1,29 +1,35 @@
 ---
 title: "Pagination"
-description: "Navigate large collections with opaque cursors."
+description: "Page through results on the endpoints that support it."
 ---
 
-List endpoints use cursor-based pagination.
+Some list endpoints support pagination. Each endpoint page shows the parameters it accepts.
+
+These endpoints accept `limit` and `cursor` as query parameters:
+
+- [List scheduled faxes](/api-reference/customer-v1/fax-send-and-manage-faxes/get-faxes-schedule.mdx): `GET /v1/faxes/schedule`
+- [List pending fax approvals](/api-reference/customer-v1/fax-send-and-manage-faxes/post-faxes-pending-approval.mdx): `POST /v1/faxes/pending-approval`
+- [List all received faxes](/api-reference/customer-v1/fax-receive-faxes/get-faxes-all-received.mdx): `GET /v1/faxes/all/received`
 
 | Parameter | Description |
 | --- | --- |
-| `limit` | Number of records to return. The default is `50`; the maximum is `1000`. |
-| `cursor` | Opaque cursor returned by a previous response. |
+| `limit` | Maximum number of records to return. |
+| `cursor` | Cursor from a previous response, used to request another page. |
 
 ```bash
-curl "https://api.amplify.xyz/v1/numbers?limit=50&cursor=CURSOR" \
+curl "https://api.amplify.xyz/v1/faxes/schedule?limit=20&cursor=CURSOR" \
   --header "Authorization: Bearer $AMPLIFY_ACCESS_TOKEN"
 ```
 
-Pagination state appears in the response `meta` object:
+The response includes a `meta` object:
 
 ```json
 {
-  "next_cursor": "opaque_next_cursor",
-  "previous_cursor": null,
-  "has_more": true,
-  "limit": 50
+  "total": 17,
+  "next_cursor": "",
+  "previous_cursor": "",
+  "limit": 20
 }
 ```
 
-Treat cursor values as opaque. Do not parse, modify, or construct them. Use `next_cursor` to continue forward and `previous_cursor` when backward navigation is available.
+To get the next page, send the `next_cursor` value as `cursor`. An empty `next_cursor` means there are no more pages.

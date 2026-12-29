@@ -15,18 +15,14 @@ The major version is part of the URL. Breaking changes require a new major versi
 
 ## Naming
 
-- Paths use lowercase plural nouns, such as `/numbers`.
-- Fields, query parameters, and enum values use `snake_case`.
-- Path parameters use resource-specific names, such as `{number_id}`.
-- Resource identifiers are numeric values represented as strings.
+- Paths use lowercase words. Many paths end with an action, such as `/v1/faxes/send` or `/v1/numbers/list`.
+- Fields and query parameters use `snake_case`. Some values use other formats. For example, `fax_status` returns `Delivered`.
+- Path parameters use resource-specific names, such as `{documentId}`.
+- IDs do not all use the same format. Some are numbers, such as `number_id: 701`. Some are ULIDs, such as `job_id: "01M1NMGG0WY0THD0YA3ZWN9WY7"`. Check the type shown on each endpoint page.
 
 ## Resource operations
 
-- Create operations return `201 Created` when work finishes synchronously.
-- Long-running operations return `202 Accepted`. Track progress on the returned resource.
-- Updates use `PATCH`.
-- `DELETE` permanently deletes a resource.
-- Resources that support a trash lifecycle use `POST /{resource}/{resource_id}/trash` and `/restore`.
+Most operations use POST, including some that only read data. Some use GET, PATCH or DELETE. Each endpoint page shows its method. Successful requests return HTTP 200.
 
 ## Unsupported v1 conventions
 

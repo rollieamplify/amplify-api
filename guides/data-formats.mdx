@@ -20,6 +20,8 @@ An E.164 number:
 - Contains no spaces, parentheses, or hyphens.
 - Contains no more than 15 digits after the `+`.
 
+Some responses return numbers without the leading `+`, for example `12025550100`. Check each endpoint's response example.
+
 ## Dates and timestamps
 
 Supply timestamps in ISO 8601 format. Use UTC when the value represents an exact moment in time:
@@ -33,6 +35,8 @@ Supply calendar dates without a time component as:
 ```text
 2026-05-06
 ```
+
+Some responses return times as Unix time in seconds, for example `received_time: 1772192800`. Check each endpoint's response example.
 
 ## PDF documents
 
